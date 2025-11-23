@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #f0f4f8, #d9e4f5);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #0077b6;
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: #023e8a;
+}
+
+header p {
+    font-size: 1em;
+    margin-top: 5px;
+}
+
+section {
+    margin-top: 30px;
+}
+
+.about h2,
+.links h2 {
+    color: #0077b6;
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.about p {
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+.links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.links li {
+    margin: 10px 0;
+}
+
+.links a {
+    color: #0077b6;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.links a:hover {
+    color: #023e8a;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.95em;
+    color: #666;
+}
